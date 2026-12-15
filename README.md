@@ -110,13 +110,6 @@ personal-budget-planner/
   <img src="docs/screenshots/summary-mobile.png" alt="Summary on a phone" width="250">
 </p>
 
-## Group members
-
-| Name | Student ID |
-|---|---|
-| _Add name_ | _Add ID_ |
-| _Add name_ | _Add ID_ |
-
 ## Course
 
 Software Project III
