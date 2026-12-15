@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Summary | Personal Budget Planner</title><link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<header class="top"><a class="brand" href="index.html"><img src="assets/images/logo.svg" alt="">Budget Planner</a>
+<nav class="nav" aria-label="Main"><a href="index.html">Dashboard</a><a href="entry.html">Budget Entry</a><a href="summary.html">Summary</a></nav></header>
+<main>
+<div class="head"><h1>Summary</h1><button id="exportBtn">Export CSV</button></div>
+<section class="panel" role="search" aria-label="Filters"><div class="filters">
+<label>Month<select id="fMonth"></select></label><label>Type<select id="fType"><option value="">All</option><option value="expense">Expense</option><option value="income">Income</option></select></label>
+<label>Category<select id="fCategory"></select></label><label>Search<input id="fQuery" type="search" placeholder="Description or note"></label>
+<button class="ghost" id="clearFilters" type="button">Clear filters</button></div></section>
+<section class="stats" aria-label="Totals for the entries shown" aria-live="polite">
+<div class="stat"><small>Income</small><b id="tIncome"></b></div><div class="stat"><small>Expenses</small><b id="tSpent"></b></div>
+<div class="stat"><small>Net</small><b id="tNet"></b></div><div class="stat"><small>Entries</small><b id="tCount"></b></div></section>
+<div class="two"><section class="panel"><h2>Spending by category</h2><br><div class="bars" id="cats"></div></section>
+<section class="panel"><h2>Budget against spending</h2><br><div id="compare"></div></section></div>
+<section class="panel"><div class="tw"><table><thead><tr><th>Date</th><th>Description</th><th>Category</th><th>Type</th><th class="n">Amount</th><th><span class="sr">Actions</span></th></tr></thead><tbody id="rows"></tbody></table></div></section>
+</main><footer class="foot" id="siteFooter"></footer>
+<script src="js/data.js"></script><script src="js/helpers.js"></script><script src="js/storage.js"></script><script src="js/budget.js"></script><script src="js/ui.js"></script>
+<script src="js/summary.js"></script></body></html>
