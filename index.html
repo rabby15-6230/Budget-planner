@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard | Personal Budget Planner</title><link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<header class="top"><a class="brand" href="index.html"><img src="assets/images/logo.svg" alt="">Budget Planner</a>
+<nav class="nav" aria-label="Main"><a href="index.html">Dashboard</a><a href="entry.html">Budget Entry</a><a href="summary.html">Summary</a></nav></header>
+<main>
+<div class="head"><h1>Dashboard</h1><label>Month<select id="month"></select></label></div>
+<section class="hero" id="hero" aria-label="Remaining budget"><p class="lbl">Remaining budget</p><p class="big" id="remaining">৳0</p><p id="heroNote"></p>
+<div class="track" id="track" role="img" aria-label="Share of the budget spent"><i id="usedFill"></i><span id="todayMark" title="Today"></span></div>
+<div class="tlabels"><span id="usedLabel"></span><span id="budgetLabel"></span></div></section>
+<section class="stats" aria-label="Month totals">
+<div class="stat"><small>Spent</small><b id="sSpent"></b></div><div class="stat"><small>Income</small><b id="sIncome"></b></div>
+<div class="stat"><small>Budget used</small><b id="sUsed"></b></div><div class="stat"><small>Month passed</small><b id="sElapsed"></b></div>
+<div class="stat"><small>Can spend per day</small><b id="sPerDay"></b></div></section>
+<div class="two"><section class="panel"><h2>Spending by category</h2><br><div class="bars" id="cats"></div></section>
+<section class="panel"><div class="row"><h2>Latest entries</h2><a href="summary.html">See all</a></div><ul class="list" id="latest"></ul></section></div>
+</main><footer class="foot" id="siteFooter"></footer>
+<script src="js/data.js"></script><script src="js/helpers.js"></script><script src="js/storage.js"></script><script src="js/budget.js"></script><script src="js/ui.js"></script>
+<script src="js/dashboard.js"></script></body></html>
