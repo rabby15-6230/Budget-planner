@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Budget Entry | Personal Budget Planner</title><link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<header class="top"><a class="brand" href="index.html"><img src="assets/images/logo.svg" alt="">Budget Planner</a>
+<nav class="nav" aria-label="Main"><a href="index.html">Dashboard</a><a href="entry.html">Budget Entry</a><a href="summary.html">Summary</a></nav></header>
+<main>
+<div class="head"><h1>Budget Entry</h1></div>
+<div class="two"><section class="panel"><h2>Add an entry</h2><br>
+<form id="entryForm" class="grid" novalidate>
+<div class="wide"><span class="lab">Type</span><div class="seg"><label><input type="radio" name="type" value="expense" checked><span>Expense</span></label><label><input type="radio" name="type" value="income"><span>Income</span></label></div></div>
+<label class="wide">Description<input name="description" type="text" maxlength="60" placeholder="e.g. Groceries"><span class="err" id="e-description"></span></label>
+<label>Amount (৳)<input name="amount" type="number" min="1" step="1" inputmode="numeric"><span class="err" id="e-amount"></span></label>
+<label>Date<input name="date" type="date"><span class="err" id="e-date"></span></label>
+<label class="wide" id="catWrap">Category<select id="category" name="category"></select></label>
+<label class="wide">Note (optional)<input name="note" type="text" maxlength="120"><span class="err" id="e-note"></span></label>
+<div class="wide"><p class="preview" id="preview" aria-live="polite"></p><button type="submit">Add entry</button></div></form></section>
+<section class="panel"><h2>Monthly budget</h2><br><label>Month<select id="month"></select></label><br>
+<form id="budgetForm" class="grid" novalidate><label>Budget (৳)<input id="budgetInput" type="number" min="1" step="100"><span class="err" id="e-budget"></span></label>
+<div><br><button type="submit">Save budget</button></div></form><p id="budgetNote"></p></section></div>
+<section class="panel"><h2>Entries this month</h2><ul class="list" id="monthList"></ul></section>
+</main><footer class="foot" id="siteFooter"></footer>
+<script src="js/data.js"></script><script src="js/helpers.js"></script><script src="js/storage.js"></script><script src="js/budget.js"></script><script src="js/ui.js"></script>
+<script src="js/entry.js"></script></body></html>
